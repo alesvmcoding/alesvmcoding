@@ -2,7 +2,8 @@
 
 Sou Analista de TI em São José dos Campos (SP) e curso Análise e Desenvolvimento de Sistemas na UNINTER. Hoje trabalho com suporte técnico N1/N2, gestão de serviços (ITSM) e automações operacionais em Python, e venho direcionando meus estudos para Infraestrutura, DevOps e Cloud Computing.
 
-[LinkedIn](https://www.linkedin.com/in/alex-sandro-365b1520b) · [alesvmelo@gmail.com](mailto:alesvmelo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-sandro-365b1520b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alesvmelo@gmail.com)
 
 ## Rumo a DevOps e Cloud Computing
 
